@@ -17,6 +17,8 @@ def execute(name,args):
     p=subprocess.run(["ssh","-o","BatchMode=yes","-o","StrictHostKeyChecking=yes","-o","ConnectTimeout=8",host,"$HOME/.local/bin/ez-term-qa-runner",*cmd],capture_output=True,timeout=240)
     if p.returncode:return {"isError":True,"content":[{"type":"text","text":p.stderr.decode(errors="replace")[-2000:] or "QA runner failed"}]}
     if name=="screenshot":
+        if not p.stdout.startswith(bytes.fromhex("ffd8")) or not p.stdout.endswith(bytes.fromhex("ffd9")):
+            return {"isError":True,"content":[{"type":"text","text":"QA runner did not return a valid JPEG."}]}
         return {"content":[{"type":"image","data":base64.b64encode(p.stdout).decode(),"mimeType":"image/jpeg"}]}
     return {"content":[{"type":"text","text":p.stdout.decode(errors="replace")[-12000:]}]}
 def serve():
