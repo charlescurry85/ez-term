@@ -33,3 +33,5 @@ Open this repository in your preferred coding agent, then give it this instructi
 > Set up EZ Term on this computer. Read AGENTS.md and docs/AI-SETUP.md. Inspect my existing SSH, networking, tmux and AI launcher configuration first. Preserve existing settings, accounts and sessions. Explain privileged changes before making them, authorize only the iPhone public key I provide, and verify connectivity and session persistence. Report anything that still requires my action.
 
 The computer setup is useful with SSH and Mosh-compatible clients even without EZ Term installed.
+
+Optional [account usage monitoring](docs/USAGE.md) refreshes provider limits every five minutes without sending prompts to working sessions.
