@@ -18,3 +18,5 @@ This guide is an executable checklist for a local AI assistant with shell access
 Report each check separately: packages, SSH service, private network route, public-key authorization, fingerprint verification, tmux persistence, optional Mosh, available launchers, and real-device acceptance. Mark any test not performed as unverified. List changed files, backup locations, and rollback steps privately; do not post host details to this repository.
 
 11. If the owner wants usage monitoring, follow [USAGE.md](USAGE.md). Register distinct authenticated accounts, enable the user timer, verify its cache and report unsupported providers. Keep all local configuration out of Git.
+
+12. If requested, follow [MCP.md](MCP.md) to install the local configuration MCP and stage non-secret settings after the phone opts in. Verify the phone receipt; never claim that staging is application.

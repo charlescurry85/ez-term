@@ -35,3 +35,5 @@ Open this repository in your preferred coding agent, then give it this instructi
 The computer setup is useful with SSH and Mosh-compatible clients even without EZ Term installed.
 
 Optional [account usage monitoring](docs/USAGE.md) refreshes provider limits every five minutes without sending prompts to working sessions.
+
+[AI configuration MCP and developer setup](docs/MCP.md) (requires a compatible app build).
